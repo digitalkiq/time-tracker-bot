@@ -1,0 +1,7 @@
+*.log
+time_log.json
+nohup.out
+run_bot.sh
+__pycache__/
+*.pyc
+.env
